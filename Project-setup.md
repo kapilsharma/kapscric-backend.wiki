@@ -33,4 +33,15 @@ If you have not already installed it, we first need to install `express-generato
 npm install -g express-generator-typescript
 ```
 
+- Within `kapscric-backend` folder, run following command to generate initial project
 
+```bash
+express-generator-typescript .
+```
+
+> Note the `.` after command. It says we need to generate files in current folder, not in a new sub-folder.
+
+> [!IMPORTANT] Branch
+> If you want to check the files generated, it can be checked on branch [generated-project](https://github.com/kapilsharma/kapscric-backend/tree/generated-project)
+
+You can check the code yourself, or if you need some details of generated code, it is available on page [understanding generated code]()
